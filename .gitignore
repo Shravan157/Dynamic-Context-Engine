@@ -1,0 +1,47 @@
+# Runtime Environments and Secret Stores
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secret.properties
+application.properties
+application-local.properties
+
+# Build Target Outputs and Executable Caches
+dist/
+build/
+target/
+out/
+bin/
+*.exe
+*.jar
+*.war
+
+# Node / JS
+node_modules/
+.pnpm-store/
+npm-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# Vendor
+vendor/
+
+# IDEs & Editor Configurations
+.idea/
+.vscode/
+*.iml
+*.suo
+*.workspace
+.DS_Store
